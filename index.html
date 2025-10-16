@@ -1,0 +1,344 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X. It's what's happening / X</title>
+    <link href="./css/output.css" rel="stylesheet">
+    <link rel="shortcut icon" href="./img/x.png">
+
+</head>
+
+<body class="bg-black text-white ">
+    <div class="flex container mx-auto m-2">
+        <div class="first  w-10 md:w-[70%] ">
+           
+            <div class="sidebar flex mt-3 flex-col items-end sticky top-0">
+                 <div class="logo hover:cursor-pointer my-4 self-start mx-16">
+                <img src="./img/tweet.png" alt="twitter image" width="80px">
+            </div>
+                <ul class="flex flex-col text-2xl px-11 space-y-3 w-full  ">
+                    <li
+                        class="flex md:justify-start justify-end items-center gap-3  hover:bg-white hover:text-black  w-fit  px-2 cursor-pointer hover:rounded-md font-bold">
+                        <i class="fa-solid fa-house"></i><span class="hidden md:block">Home</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start justify-end items-center gap-3  hover:bg-white hover:text-black  w-fit  px-2 cursor-pointer hover:rounded-md font-bold">
+                        <i class="fa-brands fa-searchengin"></i><span class="hidden md:block">Explore</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start justify-end items-center gap-3  hover:bg-white hover:text-black  w-fit  px-2 cursor-pointer hover:rounded-md font-bold">
+                        
+                        <i class="fa-solid fa-bell"></i><span class="hidden md:block">Notification</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start justify-end items-center gap-3  hover:bg-white hover:text-black  w-fit  px-2 cursor-pointer hover:rounded-md font-bold">
+                        <i class="fa-regular fa-envelope"></i><span class="hidden md:block">Messages</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start justify-end items-center gap-3  hover:bg-white hover:text-black  w-fit  px-2 cursor-pointer hover:rounded-md font-bold">
+                        <i class="fa-solid fa-mobile"></i><span class="hidden md:block">Grok</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start justify-end items-center gap-3  hover:bg-white hover:text-black  w-fit  px-2 cursor-pointer hover:rounded-md font-bold">
+                        <i class="fa-solid fa-list"></i><span class="hidden md:block">Lists</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start justify-end items-center gap-3  hover:bg-white hover:text-black  w-fit  px-2 cursor-pointer hover:rounded-md font-bold">
+                        <i class="fa-solid fa-book-bookmark"></i><span class="hidden md:block">Bookmarks</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start justify-end items-center gap-3  hover:bg-white hover:text-black  w-fit  px-2 cursor-pointer hover:rounded-md font-bold">
+                        <i class="fa-solid fa-walkie-talkie"></i><span class="hidden md:block">Communication</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start justify-end items-center gap-3  hover:bg-white hover:text-black  w-fit  px-2 cursor-pointer hover:rounded-md">
+                        <i class="fa-solid fa-vault"></i><span class="hidden md:block">Premium</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start justify-end items-center gap-3  hover:bg-white hover:text-black  w-fit  px-2 cursor-pointer hover:rounded-md">
+                        <i class="fa-solid fa-user"></i><span class="hidden md:block">Profile</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start justify-end items-center gap-3  hover:bg-white hover:text-black  w-fit  px-2 cursor-pointer hover:rounded-md">
+                        <i class="fa-solid fa-circle-chevron-down"></i><span class="hidden  md:block">More</span>
+                    </li>
+                </ul>
+                <div class="button w-full mt-5">
+                    <button
+                        class="bg-blue-300 text-white px-13 text-2xl rounded-full py-3 cursor-pointer hidden md:block ">Post</button>
+                    <button
+                        class="md:hidden text-black text-2xl rounded-full bg-blue-500 cursor-pointer "><i class="fa-solid fa-pencil"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="second  w-full border-[1px] border-x-gray-500 border-y-black hover:text-blue-400 ">
+            <div class="top flex p-3 relative">
+                <div class="absolute w-16 h-1 rounded-full bottom-0 left-[12%] bg-blue-700 z-10"></div>
+                <div class="left w-1/2 flex justify-center font-bold text-lg ">For You</div>
+                <div class="right  w-1/2  flex justify-center font-bold text-lg">Following</div>
+                <div class="settings mx-2 "><span class="material-symbols-outlined"><i
+                            class="fa-solid fa-gear"></i></span></div>
+            </div>
+            <div class="h-[1px] w-full bg-red-50"></div>
+            <div class="whaishapp flex gap-4 mt-3 my-2">
+                <div class="img">
+                    <img src="./img/twitter.jpg" alt="" width="43px">
+                </div>
+                <div class="w-full">
+                    <input class="w-full bg-black text-white outline-none my-2" type="text"
+                        placeholder="What is happening">
+
+                    <div class="text-blue-400 flex items-center gap-3 mt-4 text-sm w-full">
+                        <i class="fa-solid fa-earth-europe "></i>
+                        <span class="font-bold">Everyone can reply</span>
+                    </div>
+                    <div class="w-[90%] h-[0.2px] bg-gray-400 my-3"></div>
+                    <div class="blueicons flex gap-4 text-blue-300 cursor-pointer">
+                        <i class="fa-solid fa-image"></i>
+                        <i class="fa-solid fa-gift"></i>
+                        <i class="fa-solid fa-comment-dots"></i>
+                        <i class="fa-brands fa-square-facebook"></i>
+                        <i class="fa-brands fa-square-pinterest"></i>
+                    </div>
+                </div>
+            </div>
+            <hr class="mt-2">
+            <!-- check commet here -->
+            <div class="posts mt-5 ">
+                <div class="post ">
+                    <div class="flex gap-4">
+                        <div class="image">
+                            <img class="w-35 h-8 rounded-full bg-gray-800" src="./img/developer.png" alt="">
+                        </div>
+                        <div class="content  ">
+                            <span class="font-bold hover:underline text-white cursor-pointer">Non aesthetic things
+                                @picturesFolder . 6h</span>
+                            <div class="mt-1.5">Legend</div>
+                            <div class="posting m-2 ml-0">
+                                <img src="./img/cow.avif" alt="cow">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="icons flex mx-10 justify-around text-gray-400 cursor-pointer  ">
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-comment"></i>1k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-repeat"></i>20k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-heart-circle-plus"></i>25k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-chart-bar"></i>300k
+                        </div>
+                    </div>
+                </div>
+                <hr class="mt-2 mb-3">
+                <div class="post ">
+                    <div class="flex gap-4">
+                        <div class="image">
+                            <img class="w-35 h-8 rounded-full bg-gray-800" src="./img/developer.png" alt="">
+                        </div>
+                        <div class="content ">
+                            <span class="font-bold hover:underline text-white cursor-pointer">Non aesthetic things
+                                @picturesFolder . 6h</span>
+                            <div class="mt-1.5">Legend</div>
+                            <div class="posting m-2 ml-0">
+                                <img src="./img/cow.avif" alt="cow">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="icons flex mx-10 justify-around text-gray-400 cursor-pointer ">
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-comment"></i>1k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-repeat"></i>20k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-heart-circle-plus"></i>25k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-chart-bar"></i>300k
+                        </div>
+                    </div>
+                </div>
+                <hr class="mt-2 mb-3">
+                <div class="post ">
+                    <div class="flex gap-4">
+                        <div class="image">
+                            <img class="w-35 h-8 rounded-full bg-gray-800" src="./img/developer.png" alt="">
+                        </div>
+                        <div class="content ">
+                            <span class="font-bold hover:underline text-white cursor-pointer">Non aesthetic things
+                                @picturesFolder . 6h</span>
+                            <div class="mt-1.5">Legend</div>
+                            <div class="posting m-2 ml-0">
+                                <img src="./img/cow.avif" alt="cow">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="icons flex mx-10 justify-around text-gray-400 cursor-pointer ">
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-comment"></i>1k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-repeat"></i>20k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-heart-circle-plus"></i>25k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-chart-bar"></i>300k
+                        </div>
+                    </div>
+                </div>
+                <hr class="mt-2 mb-3">
+                <div class="post ">
+                    <div class="flex gap-4">
+                        <div class="image">
+                            <img class="w-35 h-8 rounded-full bg-gray-800" src="./img/developer.png" alt="">
+                        </div>
+                        <div class="content ">
+                            <span class="font-bold hover:underline text-white cursor-pointer">Non aesthetic things
+                                @picturesFolder . 6h</span>
+                            <div class="mt-1.5">Legend</div>
+                            <div class="posting m-2 ml-0">
+                                <img src="./img/cow.avif" alt="cow">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="icons flex mx-10 justify-around text-gray-400 cursor-pointer ">
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-comment"></i>1k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-repeat"></i>20k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-heart-circle-plus"></i>25k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-chart-bar"></i>300k
+                        </div>
+                    </div>
+                </div>
+                <hr class="mt-2 mb-3">
+                <div class="post ">
+                    <div class="flex gap-4">
+                        <div class="image">
+                            <img class="w-35 h-8 rounded-full bg-gray-800" src="./img/developer.png" alt="">
+                        </div>
+                        <div class="content ">
+                            <span class="font-bold hover:underline text-white cursor-pointer">Non aesthetic things
+                                @picturesFolder . 6h</span>
+                            <div class="mt-1.5">Legend</div>
+                            <div class="posting m-2 ml-0">
+                                <img src="./img/cow.avif" alt="cow">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="icons flex mx-10 justify-around text-gray-400 cursor-pointer ">
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-comment"></i>1k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-repeat"></i>20k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-heart-circle-plus"></i>25k
+                        </div>
+                        <div class="icon flex items-center justify-center ">
+                            <i class="fa-solid fa-chart-bar"></i>300k
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="third w-full hidden md:block ">
+            <div class="search m-4">
+                <input type="text" placeholder="Search" class="rounded-full ... bg-gray-400 invert text-black p-2 ">
+            </div>
+            <div class="whats m-3 bg-gray-900 w-70 p-3 rounded-xl">
+                <h1 class="text-xl font-bold">What's happening?</h1>
+                <div class="item my-3 px-4 p-3">
+                    <div class="font-bold mb-4">Trending in India</div>
+                    <div class="font-bold mb-4">
+                        #ArnoaldSchwarzenegger
+                    </div>
+                    <div class="font-bold mb-4">40.2k Posts</div>
+                </div>
+                <div class="item my-3 px-4 ">
+                    <div class="font-bold mb-4">Trending in Usa</div>
+                    <div class="font-bold mb-4">
+                        #War
+                    </div>
+                    <div class="font-bold mb-4">40.2k Posts</div>
+                </div>
+                <div class="item my-3 px-4 p-3">
+                    <div class="font-bold mb-4">Trending in UK</div>
+                    <div class="font-bold mb-4">
+                        #Love
+                    </div>
+                    <div class="font-bold mb-4">40.2k Posts</div>
+                </div>
+            </div>
+
+            <div class="who m-3 bg-[#16181c] w-70 py-5 rounded-xl space-y-3">
+                <h1 class="text-xl font-bold px-3">You Can Follow</h1>
+
+                <div class="item p-3 px-3 space-y-4 ">
+                    <div class="fol flex">
+                        <img  class="w-10 rounded-full" src="./img/image.png" alt="">
+                        <div class="font-bold m-2 w-full">CodeWith Harry </div>
+                    <button class="bg-white p-1.5 rounded-full text-black font-bold hover:bg-blue-500 hover:text-black cursor-pointer">Follow</button>
+                    </div>
+                    
+                   <div class="fol flex">
+                     <img  class="w-9 rounded-full" src="./img/download.jpg" alt="">
+                        <div class="font-bold m-2 w-full ">Akshay Kumar </div>
+                    <button class="bg-white p-1.5 rounded-full text-black font-bold hover:bg-blue-500 hover:text-black cursor-pointer">Follow</button>
+                    </div>
+
+                    <div class="fol flex">
+                         <img  class="w-10 rounded-full" src="./img/image.png" alt="">
+                        <div class="font-bold m-2 w-full ">Arnoald</div>
+                    <button class="bg-white p-1.5 rounded-full text-black font-bold hover:bg-blue-500 hover:text-black cursor-pointer">Follow</button>
+                    </div>
+
+                    <div class="fol flex">
+                         <img  class="w-10 rounded-full" src="./img/image.png" alt="">
+                        <div class="font-bold m-2 w-full ">Elon Mask</div>
+                    <button class="bg-white p-1.5 rounded-full text-black font-bold hover:bg-blue-500 hover:text-black cursor-pointer">Follow</button>
+                    </div>
+
+                    <div class="fol flex">
+                         <img  class="w-10 rounded-full" src="./img/image.png" alt="">
+                        <div class="font-bold m-2 w-full ">Ronaldo</div>
+                    <button class="bg-white p-1.5 rounded-full text-black font-bold hover:bg-blue-500 hover:text-black cursor-pointer">Follow</button>
+                    </div>
+
+                    <div class="fol flex">
+                         <img  class="w-10 rounded-full" src="./img/image.png" alt="">
+                        <div class="font-bold m-2 w-full ">Messi </div>
+                    <button class="bg-white p-1.5 rounded-full text-black font-bold hover:bg-blue-500 hover:text-black cursor-pointer">Follow</button>
+                    </div>
+                </div>
+
+                <div
+                    class="hey m-2 cursor-pointer  hover:text-gray-600 text-blue-500  font-semibold  px-5 w-fit underline">
+                    Show More</div>
+            </div>
+        </div>
+    </div>
+
+
+    </div>
+    </div>
+    <script src="https://kit.fontawesome.com/d6c7438f23.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
